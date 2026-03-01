@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veilles</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+     <header>
+    <h1>
+        MySQL VS MongoDB VS SQLite
+    </h1>
+  </header>
+  <section>
+    
+    
+      <h4>
+         Lors du développement d'une nouvelle application, l'une des décisions les plus cruciales pour un développeur est le choix de la base de données appropriée pour stocker et gérer les données. Les trois bases de données les plus populaires aujourd'hui — MySQL, MongoDB et SQLite
+      </h4>
+    
+   
+  </section>
+
+  <section>
+    
+        <h2>
+            Les points forts et les faiblesses
+        </h2>
+        <h3>
+            MySQL(forces)
+        </h3>
+        <p>
+            Grâce à sa conformité ACID, MySQL assure une prise en charge transactionnelle robuste, ce qui le rend idéal pour les applications nécessitant une intégrité des données élevée (par exemple, les systèmes bancaires).
+           <br>Presque tous les fournisseurs d’hébergement prennent en charge MySQL, et il s’intègre bien avec de nombreux frameworks web et langages de programmation.
+           <br><h4>Langages de programmation:</h4>
+            <br>​PHP (C'est le langage le plus historiquement lié à MySQL).
+           <br>​Python
+​           <br>Java
+​           <br>JavaScript (via Node.js)
+           <br>​C# / .NET
+          <br> ​Ruby
+           <br>​Go
+           <br><h4>Frameworks Web</h4>
+           ​ <br>Laravel ou Symfony (pour PHP)
+           <br>​Django ou Flask (pour Python)
+​           <br>Spring Boot (pour Java)
+​           <br>Express.js (pour Node.js)
+​           <br>Ruby on Rails (pour Ruby)
+​           <br>ASP.NET Core (pour C#)
+        </p>
+    
+         <h3>
+             MySQL(faiblesses) 
+         </h3>
+         <p>
+            Mise à l'échelle : Bien que MySQL puisse gérer de grands ensembles de données, sa mise à l'échelle horizontale peut s'avérer plus complexe que le mécanisme de partitionnement de MongoDB.
+         </p>
+         <p>
+            Manque de flexibilité pour les données non structurées : MySQL étant une base de données relationnelle, elle est moins adaptée aux applications traitant de grandes quantités de données non structurées ou semi-structurées.
+         </p>
+  </section>
+
+  <section>
+    <h3>
+        MongoDB (forces)
+    </h3>
+    <P>
+        Évolutivité horizontale : le partitionnement de MongoDB lui permet de gérer des ensembles de données massifs et d’évoluer horizontalement en toute simplicité.
+    </P>
+    <p>
+        Opérations d'écriture rapides : MongoDB est optimisé pour les opérations d'écriture rapides et à grande échelle, notamment lors du traitement de données non structurées.
+    </p>
+    <p>
+        Langage de requêtes riche : Il prend en charge un langage de requêtes puissant doté de nombreuses fonctionnalités pour le filtrage, le tri et l’agrégation des données.
+    </p>
+    <h3>
+        MongoDB (Faiblesses)
+    </h3>
+    <p>
+        Utilisation de la mémoire : MongoDB est relativement gourmand en mémoire car il met en cache de grandes quantités de données pour améliorer ses performances.
+    </p>
+    <p>
+        Cohérence : Par défaut, MongoDB privilégie la haute disponibilité et la tolérance aux partitions plutôt qu’une cohérence stricte, ce qui peut ne pas être idéal pour certaines applications.
+    </p>
+    <h3>
+        Cas d'Utilisation
+    </h3>
+    <p>
+        Applications Big Data : MongoDB est largement utilisé dans les applications Big Data et en temps réel qui traitent de grands volumes de données non structurées ou semi-structurées, telles que l’analyse des médias sociaux.
+    </p>
+    <p>
+        Systèmes de gestion de contenu : Sa conception axée sur les documents en fait un système parfaitement adapté aux plateformes de blogs ou aux catalogues de produits.
+    </p>
+  </section>
+
+  <section>
+    <h3>
+        SQLite (forces)
+    </h3>
+    <p>
+        Léger : Grâce à son empreinte minimale, SQLite est souvent la solution de prédilection pour les systèmes embarqués, les applications mobiles et autres applications où les ressources sont limitées.
+    </p>
+    <p>
+        Sans serveur : l’absence de processus serveur dans SQLite simplifie le déploiement et réduit la surcharge.
+    </p>
+    <p>
+        Portabilité : La base de données complète est stockée dans un seul fichier, ce qui facilite son transfert entre systèmes ou son intégration dans des applications.
+    </p>
+    <h3>
+        faiblesses
+    </h3>
+    <p>
+        Absence de fonctionnalités avancées : Il lui manque de nombreuses fonctionnalités avancées offertes par les systèmes de bases de données complets comme MySQL, telles que la réplication et le clustering.
+    </p>
+    <p>
+        Déconseillé aux grandes bases de données : SQLite est idéal pour les bases de données de petite et moyenne taille. Au-delà d'une certaine taille, ses performances peuvent se dégrader.
+    </p>
+    <h3>
+        Cas d'utilisation
+    </h3>
+    <p>
+        Développement et prototypage : SQLite est souvent utilisé dans les premières phases de développement et de prototypage avant de passer à des bases de données plus puissantes comme MySQL ou MongoDB.
+    </p>
+    <p>
+        Applications mobiles : SQLite est la base de données par défaut pour les applications Android et iOS en raison de sa légèreté et de sa nature sans serveur.
+    </p>
+  </section>
+
+  <section>
+    <h4>
+        MySQL excelle dans la gestion des données relationnelles et la cohérence transactionnelle.
+        <br>MongoDB est idéal pour les applications telles que le commerce électronique et les systèmes financiers.
+        <br>SQLite , quant à lui, est léger et portable, idéal pour les systèmes embarqués, les applications mobiles et les petits projets où la simplicité et l'efficacité des ressources sont primordiales.
+    </h4>
+  </section>
+
+</body>
+</html>
